@@ -1,0 +1,10 @@
+name: ara5049
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Digital Colouring Curator — digital colouring curator with annotated selection, criteria, personal rankings and local recommendations (ARA 5049, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5049:
+    main: src/main.cr

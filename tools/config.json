@@ -1,0 +1,33 @@
+{
+ "n": 5049,
+ "name": "Digital Colouring Curator",
+ "function": "digital colouring curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#06d6a0",
+ "layout": "page",
+ "port": 50490,
+ "defaults": [
+  48.0,
+  12.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  36.0,
+  3.6,
+  32.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (coloured pages)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"44\" cy=\"44\" r=\"20\" fill=\"#06d6a0\" opacity=\"0.55\"/><circle cx=\"76\" cy=\"44\" r=\"20\" fill=\"#06d6a0\" opacity=\"0.3\"/><circle cx=\"60\" cy=\"72\" r=\"20\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"6\"/><path d=\"M30 104 h60\" stroke=\"#06d6a0\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
